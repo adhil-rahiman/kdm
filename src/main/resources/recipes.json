@@ -1,0 +1,52 @@
+{
+  "retrofit": {
+    "description": "Type-safe HTTP client for Android",
+    "artifacts": [
+      {
+        "group": "com.squareup.retrofit2",
+        "name": "retrofit",
+        "repository": "mavenCentral"
+      }
+    ],
+    "tomlUpdates": {
+      "versions": [
+        {
+          "key": "retrofit",
+          "value": "latest"
+        }
+      ],
+      "libraries": [
+        {
+          "alias": "retrofit",
+          "ref": "versions.retrofit"
+        }
+      ]
+    },
+    "dependencyTemplate": "implementation(libs.retrofit)"
+  },
+  "material": {
+    "description": "Material Design components",
+    "artifacts": [
+      {
+        "group": "com.google.android.material",
+        "name": "material",
+        "repository": "google"
+      }
+    ],
+    "tomlUpdates": {
+      "versions": [
+        {
+          "key": "material",
+          "value": "latest"
+        }
+      ],
+      "libraries": [
+        {
+          "alias": "material",
+          "ref": "versions.material"
+        }
+      ]
+    },
+    "dependencyTemplate": "implementation(libs.material)"
+  }
+}
